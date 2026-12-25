@@ -1,0 +1,30 @@
+# Build output
+/build/
+/out/
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# Editor and system files
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and secrets
+*.log
+.env
+
+# Stays on my computer: AI helper files, learning notes and art drafts
+/.claude/
+/CLAUDE.md
+/AGENTS.md
+/docs/
+/prototypes/
+/IDEAS.md
