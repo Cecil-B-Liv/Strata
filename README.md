@@ -1,6 +1,6 @@
 # Strata
 
-A 2D factory game set on a fossil dig. Dig up fossils, rebuild skeletons, revive dinosaurs and put them to work in your factory.
+A 2D factory game set on a fossil dig. Tame wild dinosaurs, dig up fossils, bring extinct ones back to life and put them all to work in your factory.
 
 ![A factory yard with belts, machines and dinosaurs at work](media/strata.gif)
 
@@ -16,8 +16,11 @@ I'm making it in C++20 with SDL3 to learn game programming.
 - Drills, belts, a crusher, a sorter and chests
 - Stone and bone pieces piling up in the chests, with the totals in an inventory panel
 
-After that comes the first dinosaur: a Triceratops that hatches, grows up in a pen and gets a job.
+After that comes the first dinosaur: a wild Parasaurolophus. You lure it into a cage with ferns, feed it in a pen until it trusts you, and give it a job carrying items. Hatching dinosaurs from fossils follows later.
 
 ## Credits
 
-Most dinosaurs are drawn from side views by TotalDino on Wikimedia Commons ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), made smaller and redrawn as pixels.
+The two animals in the picture are pixel versions of other people's art:
+
+- **Parasaurolophus:** "Evo Parasaurolophus concept" by PaleoARK, a mod for ARK
+- **Quetzalcoatlus:** a painting by `@manu_paleoart` for Dark Continent
